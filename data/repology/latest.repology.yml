@@ -1,13 +1,26 @@
-- repo: scoop
-  subrepo: main
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: ouch
   binname: ouch
   visiblename: ouch
   version: 0.8.3
-  origversion: null
+  origversion: 0.8.3-1
   status: newest
+  summary: A command line utility for easily compressing and decompressing files and directories
   licenses:
     - MIT
-- repo: parabola
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: ouch
+  binname: ouch
+  visiblename: ouch
+  version: 0.8.3
+  origversion: 0.8.3-1
+  status: newest
+  summary: A command line utility for easily compressing and decompressing files and directories
+  licenses:
+    - MIT
+- repo: manjaro_unstable
   subrepo: extra
   srcname: ouch
   binname: ouch
@@ -51,18 +64,6 @@
   summary: Bash completions for ouch
   maintainers:
     - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: ouch
-  visiblename: ouch
-  version: 0.5.1
-  origversion: null
-  status: outdated
-  summary: A command-line utility for easily compressing and decompressing files and directories
-  maintainers:
-    - figsoda@pm.me
-    - sibi@psibi.in
   licenses:
     - MIT
 - repo: alpine_edge
@@ -201,26 +202,27 @@
     - yuri@freebsd.org
   categories:
     - archivers
-- repo: opensuse_tumbleweed
-  subrepo: src-oss
-  srcname: ouch
-  binnames:
-    - ouch
-    - ouch-debuginfo
-    - ouch-debugsource
-  visiblename: ouch
-  version: 0.8.3
-  origversion: 0.8.3-1.1
-  status: newest
-  summary: Compression and decompression utility for the terminal
-  licenses:
-    - MIT
-  categories:
-    - Productivity/Archiving/Compression
 - repo: gentoo_ovl_guru
   srcname: app-arch/ouch
   visiblename: app-arch/ouch
   version: 0.8.2
+  origversion: null
+  status: legacy
+  summary: A cli utility for easily compressing and decompressing files and directories
+  maintainers:
+    - freijon@kagimail.com
+  licenses:
+    - MIT
+    - Apache-2.0
+    - BSD
+    - Unicode-DFS-2016
+    - ZLIB
+  categories:
+    - app-arch
+- repo: gentoo_ovl_guru
+  srcname: app-arch/ouch
+  visiblename: app-arch/ouch
+  version: 0.8.1
   origversion: null
   status: legacy
   summary: A cli utility for easily compressing and decompressing files and directories
@@ -246,23 +248,6 @@
     - sibi@psibi.in
   licenses:
     - MIT
-- repo: gentoo_ovl_guru
-  srcname: app-arch/ouch
-  visiblename: app-arch/ouch
-  version: 0.8.1
-  origversion: null
-  status: legacy
-  summary: A cli utility for easily compressing and decompressing files and directories
-  maintainers:
-    - freijon@kagimail.com
-  licenses:
-    - MIT
-    - Apache-2.0
-    - BSD
-    - Unicode-DFS-2016
-    - ZLIB
-  categories:
-    - app-arch
 - repo: gentoo_ovl_guru
   srcname: app-arch/ouch
   visiblename: app-arch/ouch
@@ -384,37 +369,16 @@
     - MIT
   categories:
     - sysutils
-- repo: manjaro_stable
-  subrepo: extra
+- repo: nix_stable_24_05
   srcname: ouch
-  binname: ouch
   visiblename: ouch
-  version: 0.8.3
-  origversion: 0.8.3-1
-  status: newest
-  summary: A command line utility for easily compressing and decompressing files and directories
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: ouch
-  binname: ouch
-  visiblename: ouch
-  version: 0.8.3
-  origversion: 0.8.3-1
-  status: newest
-  summary: A command line utility for easily compressing and decompressing files and directories
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: ouch
-  binname: ouch
-  visiblename: ouch
-  version: 0.8.3
-  origversion: 0.8.3-1
-  status: newest
-  summary: A command line utility for easily compressing and decompressing files and directories
+  version: 0.5.1
+  origversion: null
+  status: outdated
+  summary: A command-line utility for easily compressing and decompressing files and directories
+  maintainers:
+    - figsoda@pm.me
+    - sibi@psibi.in
   licenses:
     - MIT
 - repo: nix_stable_25_05
@@ -469,6 +433,33 @@
   licenses:
     - MIT
     - Unfree redistributable
+- repo: nix_stable_26_11
+  srcname: ouch
+  visiblename: ouch
+  version: 0.8.3
+  origversion: null
+  status: newest
+  summary: Command-line utility for easily compressing and decompressing files and directories
+  maintainers:
+    - sibi@psibi.in
+    - krovuxdev@proton.me
+    - milestheperson@posteo.net
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: ouch-rar
+  visiblename: ouch
+  version: 0.8.3
+  origversion: null
+  status: newest
+  summary: Command-line utility for easily compressing and decompressing files and directories
+  maintainers:
+    - sibi@psibi.in
+    - krovuxdev@proton.me
+    - milestheperson@posteo.net
+  licenses:
+    - MIT
+    - Unfree redistributable
 - repo: nix_unstable
   srcname: ouch
   visiblename: ouch
@@ -508,6 +499,31 @@
     - MIT
   categories:
     - Productivity/Archiving/Compression
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: ouch
+  binnames:
+    - ouch
+    - ouch-debuginfo
+    - ouch-debugsource
+  visiblename: ouch
+  version: 0.8.3
+  origversion: 0.8.3-1.1
+  status: newest
+  summary: Compression and decompression utility for the terminal
+  licenses:
+    - MIT
+  categories:
+    - Productivity/Archiving/Compression
+- repo: scoop
+  subrepo: main
+  binname: ouch
+  visiblename: ouch
+  version: 0.8.3
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: slackbuilds
   srcname: system/ouch
   visiblename: system/ouch
@@ -541,78 +557,6 @@
   summary: Painless compression and decompression for your terminal
   maintainers:
     - gouranga.das.khulna@gmail.com
-- repo: terra_39
-  srcname: rust-ouch
-  binname: ouch
-  visiblename: ouch
-  version: 0.5.1
-  origversion: 0.5.1-1.fc39
-  status: outdated
-  summary: Command-line utility for easily compressing and decompressing files and directories
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_39
-  srcname: rust-ouch
-  binname: ouch
-  visiblename: ouch
-  version: 0.5.1
-  origversion: 0.5.1-1.fc39
-  status: outdated
-  summary: Command-line utility for easily compressing and decompressing files and directories
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_39
-  srcname: rust-ouch
-  binname: ouch-debuginfo
-  visiblename: ouch-debuginfo
-  version: 0.5.1
-  origversion: 0.5.1-1.fc39
-  status: outdated
-  summary: Debug information for package ouch
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_39
-  srcname: rust-ouch
-  binname: ouch-debuginfo
-  visiblename: ouch-debuginfo
-  version: 0.5.1
-  origversion: 0.5.1-1.fc39
-  status: outdated
-  summary: Debug information for package ouch
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_39
-  srcname: rust-ouch
-  binname: rust-ouch-debugsource
-  visiblename: rust-ouch-debugsource
-  version: 0.5.1
-  origversion: 0.5.1-1.fc39
-  status: outdated
-  summary: Debug sources for package rust-ouch
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_39
-  srcname: rust-ouch
-  binname: rust-ouch-debugsource
-  visiblename: rust-ouch-debugsource
-  version: 0.5.1
-  origversion: 0.5.1-1.fc39
-  status: outdated
-  summary: Debug sources for package rust-ouch
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
 - repo: terra_40
   srcname: rust-ouch
   binname: ouch
