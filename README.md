@@ -38,7 +38,7 @@ Total: **7,812** lines of code across **48** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,005 · **Forks**: 174 · **Open issues**: 316 · **Contributors**: 62
+- **Stars**: 3,927 · **Forks**: 175 · **Open issues**: 316 · **Contributors**: 62
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **7,812** lines of code across **48** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 16 | 1 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 23 | 1 | 4 | 0 |
-| 90d | 2026-09-15 | 0 | 1 | 37 | 1 | 9 | 1 |
-| last180d | 2026-06-17 | 3 | 44 | 41 | 7 | 11 | 49 |
-| 360d | 2025-12-19 | 6 | 118 | 45 | 21 | 17 | 131 |
-| last720d | 2024-12-24 | 8 | 178 | 47 | 62 | 39 | 210 |
+| 30d | 2026-11-15 | 0 | 0 | 16 | 1 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 22 | 1 | 4 | 0 |
+| 90d | 2026-09-16 | 0 | 0 | 37 | 1 | 9 | 1 |
+| last180d | 2026-06-18 | 3 | 44 | 41 | 7 | 11 | 49 |
+| 360d | 2025-12-20 | 6 | 118 | 45 | 21 | 17 | 131 |
+| last720d | 2024-12-25 | 8 | 178 | 47 | 62 | 39 | 210 |
 
 ## Release assets
 
@@ -86,6 +86,19 @@ Total: **7,812** lines of code across **48** files in the top 5 languages.
 | [ouch-x86_64-unknown-linux-musl.tar.gz](https://github.com/ouch-org/ouch/releases/download/0.8.3/ouch-x86_64-unknown-linux-musl.tar.gz) | 2.7 MiB | `native/linux/x64/musl` |
 | [ouch-x86_64-unknown-linux-musl.tar.gz.sigstore.json](https://github.com/ouch-org/ouch/releases/download/0.8.3/ouch-x86_64-unknown-linux-musl.tar.gz.sigstore.json) | 8.6 KiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **64** distros on [repology.org](https://repology.org/project/ouch). **23** are ✅ on the latest upstream release, **35** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.8.3` | ✅ latest |
+| Homebrew | `0.8.3` | ✅ latest |
+| Nix unstable | `0.8.3` | ✅ latest |
+| Void | `0.8.1` | ⚠️ outdated |
+| Alpine edge | `0.6.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.8.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for ouch lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ouch` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +108,4 @@ Install metadata for ouch lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:58:26Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:42:44Z._
