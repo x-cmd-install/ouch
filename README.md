@@ -14,11 +14,11 @@ x install ouch
 
 ## Code insight
 
-Total: **7,812** lines of code across **48** files in the top 5 languages.
+Total: **7,993** lines of code across **48** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 7,294 | 378 | 1,141 | 38 |
+| Rust | 7,475 | 385 | 1,153 | 38 |
 | Sh | 221 | 48 | 62 | 4 |
 | Python | 165 | 2 | 36 | 1 |
 | Toml | 113 | 8 | 11 | 4 |
@@ -33,7 +33,7 @@ Total: **7,812** lines of code across **48** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.8.3` (2026-09-13)
-- **Last commit**: 2026-09-24
+- **Last commit**: 2026-12-16
 - **Assets in release**: 26
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **7,812** lines of code across **48** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 655 · **Open PRs**: 48 · **Closed issues**: 231 · **Open issues**: 85 · **Commits**: 1562
+- **Releases**: 19 · **Merged PRs**: 659 · **Open PRs**: 42 · **Closed issues**: 232 · **Open issues**: 84 · **Commits**: 1570
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 16 | 1 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 22 | 1 | 4 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 37 | 1 | 9 | 1 |
-| last180d | 2026-06-18 | 3 | 44 | 41 | 7 | 11 | 49 |
-| 360d | 2025-12-20 | 6 | 118 | 45 | 21 | 17 | 131 |
-| last720d | 2024-12-25 | 8 | 178 | 47 | 62 | 39 | 210 |
+| 30d | 2026-11-16 | 0 | 1 | 13 | 1 | 0 | 0 |
+| last60d | 2026-10-17 | 0 | 2 | 18 | 2 | 3 | 3 |
+| 90d | 2026-09-17 | 0 | 4 | 28 | 2 | 8 | 5 |
+| last180d | 2026-06-19 | 3 | 48 | 35 | 8 | 10 | 53 |
+| 360d | 2025-12-21 | 6 | 122 | 38 | 22 | 16 | 135 |
+| last720d | 2024-12-26 | 8 | 182 | 41 | 63 | 38 | 218 |
 
 ## Release assets
 
@@ -86,19 +86,6 @@ Total: **7,812** lines of code across **48** files in the top 5 languages.
 | [ouch-x86_64-unknown-linux-musl.tar.gz](https://github.com/ouch-org/ouch/releases/download/0.8.3/ouch-x86_64-unknown-linux-musl.tar.gz) | 2.7 MiB | `native/linux/x64/musl` |
 | [ouch-x86_64-unknown-linux-musl.tar.gz.sigstore.json](https://github.com/ouch-org/ouch/releases/download/0.8.3/ouch-x86_64-unknown-linux-musl.tar.gz.sigstore.json) | 8.6 KiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **64** distros on [repology.org](https://repology.org/project/ouch). **23** are ✅ on the latest upstream release, **35** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.8.3` | ✅ latest |
-| Homebrew | `0.8.3` | ✅ latest |
-| Nix unstable | `0.8.3` | ✅ latest |
-| Void | `0.8.1` | ⚠️ outdated |
-| Alpine edge | `0.6.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.8.3` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for ouch lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ouch` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +95,4 @@ Install metadata for ouch lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:42:44Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:07:33Z._
