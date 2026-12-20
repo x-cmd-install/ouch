@@ -14,14 +14,14 @@ x install ouch
 
 ## Code insight
 
-Total: **8,756** lines of code across **49** files in the top 5 languages.
+Total: **8,907** lines of code across **49** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 8,236 | 423 | 1,256 | 39 |
+| Rust | 8,391 | 435 | 1,271 | 39 |
 | Sh | 221 | 48 | 62 | 4 |
 | Python | 165 | 2 | 36 | 1 |
-| Toml | 115 | 8 | 11 | 4 |
+| Toml | 111 | 8 | 11 | 4 |
 | Nix | 19 | 0 | 3 | 1 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **8,756** lines of code across **49** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.8.3` (2026-09-13)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 3,931 · **Forks**: 178 · **Open issues**: 316 · **Contributors**: 66
+- **Stars**: 3,934 · **Forks**: 178 · **Open issues**: 316 · **Contributors**: 66
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 671 · **Open PRs**: 29 · **Closed issues**: 234 · **Open issues**: 82 · **Commits**: 1582
+- **Releases**: 19 · **Merged PRs**: 675 · **Open PRs**: 29 · **Closed issues**: 245 · **Open issues**: 71 · **Commits**: 1586
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 5 | 9 | 1 | 0 | 11 |
-| last60d | 2026-10-20 | 0 | 10 | 12 | 3 | 2 | 14 |
-| 90d | 2026-09-20 | 0 | 14 | 18 | 3 | 7 | 17 |
-| last180d | 2026-06-22 | 3 | 58 | 22 | 8 | 9 | 65 |
-| 360d | 2025-12-24 | 6 | 134 | 25 | 23 | 15 | 147 |
-| last720d | 2024-12-29 | 8 | 194 | 28 | 63 | 37 | 230 |
+| 30d | 2026-11-20 | 0 | 7 | 12 | 1 | 0 | 15 |
+| last60d | 2026-10-21 | 0 | 13 | 14 | 3 | 2 | 18 |
+| 90d | 2026-09-21 | 0 | 17 | 20 | 4 | 6 | 20 |
+| last180d | 2026-06-23 | 3 | 62 | 23 | 9 | 8 | 66 |
+| 360d | 2025-12-25 | 6 | 138 | 26 | 25 | 13 | 151 |
+| last720d | 2024-12-30 | 8 | 198 | 29 | 69 | 31 | 234 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for ouch lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:03:21Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:46:19Z._
