@@ -38,22 +38,22 @@ Total: **9,526** lines of code across **49** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,950 · **Forks**: 179 · **Open issues**: 317 · **Contributors**: 71
+- **Stars**: 3,952 · **Forks**: 180 · **Open issues**: 317 · **Contributors**: 71
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 688 · **Open PRs**: 22 · **Closed issues**: 248 · **Open issues**: 69 · **Commits**: 1600
+- **Releases**: 19 · **Merged PRs**: 688 · **Open PRs**: 25 · **Closed issues**: 248 · **Open issues**: 69 · **Commits**: 1600
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 18 | 10 | 1 | 1 | 28 |
-| last60d | 2026-10-26 | 0 | 23 | 11 | 3 | 1 | 31 |
-| 90d | 2026-09-26 | 0 | 29 | 16 | 6 | 5 | 33 |
-| last180d | 2026-06-28 | 3 | 74 | 16 | 11 | 7 | 79 |
-| 360d | 2025-12-30 | 6 | 151 | 19 | 27 | 12 | 164 |
-| last720d | 2025-01-04 | 8 | 211 | 22 | 72 | 29 | 248 |
+| 30d | 2026-11-26 | 0 | 18 | 13 | 1 | 1 | 28 |
+| last60d | 2026-10-27 | 0 | 22 | 14 | 2 | 1 | 31 |
+| 90d | 2026-09-27 | 0 | 29 | 18 | 6 | 4 | 33 |
+| last180d | 2026-06-29 | 3 | 73 | 19 | 11 | 7 | 79 |
+| 360d | 2025-12-31 | 6 | 151 | 22 | 27 | 12 | 164 |
+| last720d | 2025-01-05 | 8 | 211 | 25 | 72 | 29 | 248 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for ouch lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:46:08Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:43:37Z._
