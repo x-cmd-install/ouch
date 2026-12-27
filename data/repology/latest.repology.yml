@@ -1,23 +1,13 @@
-- repo: manjaro_stable
-  subrepo: extra
+- repo: nix_stable_24_11
   srcname: ouch
-  binname: ouch
   visiblename: ouch
-  version: 0.8.3
-  origversion: 0.8.3-1
-  status: newest
-  summary: A command line utility for easily compressing and decompressing files and directories
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: ouch
-  binname: ouch
-  visiblename: ouch
-  version: 0.8.3
-  origversion: 0.8.3-1
-  status: newest
-  summary: A command line utility for easily compressing and decompressing files and directories
+  version: 0.5.1
+  origversion: null
+  status: outdated
+  summary: Command-line utility for easily compressing and decompressing files and directories
+  maintainers:
+    - figsoda@pm.me
+    - sibi@psibi.in
   licenses:
     - MIT
 - repo: aerynos
@@ -53,17 +43,6 @@
   summary: Bash completions for ouch
   maintainers:
     - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: ouch
-  binname: ouch
-  visiblename: ouch
-  version: 0.8.3
-  origversion: 0.8.3-1
-  status: newest
-  summary: A command line utility for easily compressing and decompressing files and directories
   licenses:
     - MIT
 - repo: alpine_edge
@@ -357,6 +336,39 @@
     - MIT
   categories:
     - sysutils
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: ouch
+  binname: ouch
+  visiblename: ouch
+  version: 0.8.3
+  origversion: 0.8.3-1
+  status: newest
+  summary: A command line utility for easily compressing and decompressing files and directories
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: ouch
+  binname: ouch
+  visiblename: ouch
+  version: 0.8.3
+  origversion: 0.8.3-1
+  status: newest
+  summary: A command line utility for easily compressing and decompressing files and directories
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: ouch
+  binname: ouch
+  visiblename: ouch
+  version: 0.8.3
+  origversion: 0.8.3-1
+  status: newest
+  summary: A command line utility for easily compressing and decompressing files and directories
+  licenses:
+    - MIT
 - repo: nix_stable_24_05
   srcname: ouch
   visiblename: ouch
@@ -364,18 +376,6 @@
   origversion: null
   status: outdated
   summary: A command-line utility for easily compressing and decompressing files and directories
-  maintainers:
-    - figsoda@pm.me
-    - sibi@psibi.in
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: ouch
-  visiblename: ouch
-  version: 0.5.1
-  origversion: null
-  status: outdated
-  summary: Command-line utility for easily compressing and decompressing files and directories
   maintainers:
     - figsoda@pm.me
     - sibi@psibi.in
@@ -557,6 +557,8 @@
   summary: Painless compression and decompression for your terminal
   maintainers:
     - gouranga.das.khulna@gmail.com
+  categories:
+    - Utilities
 - repo: terra_40
   srcname: rust-ouch
   binname: ouch
@@ -773,6 +775,18 @@
     - MIT
   categories:
     - Development/Debug
+- repo: vaur
+  srcname: ouch-git
+  binname: ouch-git
+  visiblename: ouch-git
+  version: r1425.1920a65
+  origversion: r1425.1920a65-1
+  status: rolling
+  summary: Painless compression and decompression in the terminal (git version)
+  maintainers:
+    - fontskeepmeawake@aur
+  licenses:
+    - MIT
 - repo: void_x86_64
   subrepo: x86_64
   srcname: ouch
@@ -786,12 +800,3 @@
     - orphan@voidlinux.org
   licenses:
     - MIT
-- repo: wikidata
-  srcname: Q127557806
-  visiblename: ouch
-  version: 0.8.3
-  origversion: null
-  status: newest
-  summary: command-line utility for easily compressing and decompressing files and directories
-  licenses:
-    - MIT License
