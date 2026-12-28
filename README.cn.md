@@ -14,11 +14,11 @@ x install ouch
 
 ## 代码洞察
 
-合计: **9,586** 行代码（覆盖前 5 种语言、共 **49** 个文件）。
+合计: **9,608** 行代码（覆盖前 5 种语言、共 **49** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 9,070 | 491 | 1,347 | 39 |
+| Rust | 9,092 | 492 | 1,349 | 39 |
 | Sh | 221 | 48 | 62 | 4 |
 | Python | 165 | 2 | 36 | 1 |
 | Toml | 111 | 8 | 11 | 4 |
@@ -33,27 +33,27 @@ x install ouch
 ## 发布
 
 - **最新版本**: `0.8.3` (2026-09-13)
-- **最近提交**: 2026-12-26
+- **最近提交**: 2026-12-27
 - **Release 含资产**: 26 个
 
 ## 流行度
 
-- **Star**: 3,955 · **Fork**: 181 · **开放 issue**: 318 · **贡献者**: 72
+- **Star**: 3,955 · **Fork**: 181 · **开放 issue**: 318 · **贡献者**: 73
 
 ## 累计统计
 
-- **发布数**: 19 · **已合并 PR**: 693 · **开放 PR**: 24 · **已关闭 issue**: 249 · **开放 issue**: 69 · **提交数**: 1605
+- **发布数**: 19 · **已合并 PR**: 695 · **开放 PR**: 23 · **已关闭 issue**: 250 · **开放 issue**: 68 · **提交数**: 1607
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 23 | 12 | 2 | 1 | 33 |
-| last60d | 2026-10-28 | 0 | 27 | 13 | 3 | 1 | 35 |
-| 90d | 2026-09-28 | 0 | 34 | 17 | 7 | 4 | 38 |
-| last180d | 2026-06-30 | 3 | 78 | 18 | 12 | 7 | 78 |
-| 360d | 2026-01-01 | 6 | 156 | 21 | 28 | 12 | 169 |
-| last720d | 2025-01-06 | 8 | 216 | 24 | 73 | 29 | 253 |
+| 30d | 2026-11-28 | 0 | 25 | 11 | 2 | 1 | 35 |
+| last60d | 2026-10-29 | 0 | 29 | 12 | 3 | 1 | 37 |
+| 90d | 2026-09-29 | 0 | 36 | 14 | 7 | 3 | 40 |
+| last180d | 2026-07-01 | 3 | 80 | 17 | 12 | 7 | 80 |
+| 360d | 2026-01-02 | 6 | 158 | 20 | 28 | 12 | 171 |
+| last720d | 2025-01-07 | 8 | 218 | 23 | 73 | 29 | 255 |
 
 ## Release 资产
 
@@ -86,19 +86,6 @@ x install ouch
 | [ouch-x86_64-unknown-linux-musl.tar.gz](https://github.com/ouch-org/ouch/releases/download/0.8.3/ouch-x86_64-unknown-linux-musl.tar.gz) | 2.7 MiB | `native/linux/x64/musl` |
 | [ouch-x86_64-unknown-linux-musl.tar.gz.sigstore.json](https://github.com/ouch-org/ouch/releases/download/0.8.3/ouch-x86_64-unknown-linux-musl.tar.gz.sigstore.json) | 8.6 KiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/ouch) 上共有 **64** 个发行版报告此项目。**22** 个 ✅ 已是最新上游版本，**35** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.8.3` | ✅ latest |
-| Homebrew | `0.8.3` | ✅ latest |
-| Nix unstable | `0.8.3` | ✅ latest |
-| Void | `0.8.1` | ⚠️ outdated |
-| Alpine edge | `0.6.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.8.3` | ✅ latest |
-
 ## 改进这些数据
 
 ouch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `ouch` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -108,4 +95,4 @@ ouch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T05:31:36Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T06:00:27Z._
