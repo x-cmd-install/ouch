@@ -14,11 +14,11 @@ x install ouch
 
 ## Code insight
 
-Total: **9,608** lines of code across **49** files in the top 5 languages.
+Total: **9,692** lines of code across **49** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 9,092 | 492 | 1,349 | 39 |
+| Rust | 9,176 | 497 | 1,358 | 39 |
 | Sh | 221 | 48 | 62 | 4 |
 | Python | 165 | 2 | 36 | 1 |
 | Toml | 111 | 8 | 11 | 4 |
@@ -33,27 +33,27 @@ Total: **9,608** lines of code across **49** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.8.3` (2026-09-13)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-28
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 3,955 · **Forks**: 181 · **Open issues**: 318 · **Contributors**: 73
+- **Stars**: 3,958 · **Forks**: 183 · **Open issues**: 318 · **Contributors**: 73
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 695 · **Open PRs**: 23 · **Closed issues**: 250 · **Open issues**: 68 · **Commits**: 1607
+- **Releases**: 19 · **Merged PRs**: 696 · **Open PRs**: 25 · **Closed issues**: 250 · **Open issues**: 68 · **Commits**: 1608
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 25 | 11 | 2 | 1 | 35 |
-| last60d | 2026-10-29 | 0 | 29 | 12 | 3 | 1 | 37 |
-| 90d | 2026-09-29 | 0 | 36 | 14 | 7 | 3 | 40 |
-| last180d | 2026-07-01 | 3 | 80 | 17 | 12 | 7 | 80 |
-| 360d | 2026-01-02 | 6 | 158 | 20 | 28 | 12 | 171 |
-| last720d | 2025-01-07 | 8 | 218 | 23 | 73 | 29 | 255 |
+| 30d | 2026-11-29 | 0 | 26 | 13 | 2 | 1 | 36 |
+| last60d | 2026-10-30 | 0 | 30 | 14 | 3 | 1 | 38 |
+| 90d | 2026-09-30 | 0 | 37 | 15 | 7 | 2 | 41 |
+| last180d | 2026-07-02 | 3 | 81 | 19 | 12 | 7 | 81 |
+| 360d | 2026-01-03 | 6 | 159 | 22 | 28 | 12 | 172 |
+| last720d | 2025-01-08 | 8 | 219 | 25 | 72 | 29 | 256 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for ouch lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:00:27Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:08:30Z._
